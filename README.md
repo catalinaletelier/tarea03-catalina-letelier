@@ -18,4 +18,4 @@ También incorporé imágenes de apoyo y un gráfico principal para complementar
 
 ## Link del sitio publicado
 
-Pegar aquí el link de GitHub Pages cuando esté disponible.
+https://catalinaletelier.github.io/tarea03-catalina-letelier/ 
